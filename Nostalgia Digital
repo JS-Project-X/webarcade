@@ -95942,6 +95942,17 @@
       "background": "https://archive.org/download/image_20260510_1940/GBA%20frente%20thunbnail.png",
       "items": [
         {
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Moemon%20-%20Fire%20Red.gba"
+          },
+          "type": "gba",
+          "title": " Moemon Fire Red",
+          "added": 1793034522404,
+          "longTitle": " Moemon Fire Red",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTziVVXHpwQWBlzK7hDXIXZhCQ9FrweY67wchJUlNE-aA&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnMTeoAioP2rxuL-Ro5iRRGj8G1JwVrQd_X0JVPGRQ4Q&s=10"
+        },
+        {
           "title": "2 in 1 - Asterix & Obelix - Bash Them All! + Asterix & Obelix",
           "longTitle": "2 in 1 - Asterix & Obelix - Bash Them All! + Asterix & Obelix XXL",
           "type": "gba",
@@ -95952,19 +95963,6 @@
           "added": 1793032959160,
           "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSvp4gYvLAqrBrqeKEmVaIgvyAm2hEutu7aIvZ-Vq0w&s=10",
           "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKkonBG7amIJr2MDfjH2DRc5r1Ijit3dM18IbbAAH8GA&s=10"
-        },
-        {
-          "title": "Advance Wars 2 - Black Hole Rising",
-          "longTitle": "Advance Wars 2 - Black Hole Rising",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(USA)%20(Virtual%20Console).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(USA)%20(Virtual%20Console).png",
-          "description": "The turn based strategy war continues. Choose your army and take to the streets to reclaim the world.\n\nTroops, tanks, air and sea units are all available, at a cost. After each mission, you use your points earned to purchase new units and Commanding Officers, that add an additional level of power and experience for your army (whether it be greater strength, faster response times or stronger attack ability).\n\nYou can also create your own maps for Skirmish mode, and take on up to 4 players in a battle royal.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Advance%20Wars%202%20-%20Black%20Hole%20Rising.gba"
-          },
-          "added": 1793033228404
         },
         {
           "title": "Advance Wars",
@@ -95978,6 +95976,19 @@
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Advance%20Wars.gba"
           },
           "added": 1793033236170
+        },
+        {
+          "title": "Advance Wars 2 - Black Hole Rising",
+          "longTitle": "Advance Wars 2 - Black Hole Rising",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(USA)%20(Virtual%20Console).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(USA)%20(Virtual%20Console).png",
+          "description": "The turn based strategy war continues. Choose your army and take to the streets to reclaim the world.\n\nTroops, tanks, air and sea units are all available, at a cost. After each mission, you use your points earned to purchase new units and Commanding Officers, that add an additional level of power and experience for your army (whether it be greater strength, faster response times or stronger attack ability).\n\nYou can also create your own maps for Skirmish mode, and take on up to 4 players in a battle royal.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Advance%20Wars%202%20-%20Black%20Hole%20Rising.gba"
+          },
+          "added": 1793033228404
         },
         {
           "title": "Agent Hugo - Roborumble",
@@ -96409,19 +96420,6 @@
           "added": 1793033696711
         },
         {
-          "title": "Donkey Kong Country 3",
-          "longTitle": "Donkey Kong Country 3",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Donkey%20Kong%20Country%203%20(USA).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Donkey%20Kong%20Country%203%20(USA).png",
-          "description": "Released in the arcades in 1983, Donkey Kong 3 is the third of the \"Donkey Kong\" arcade game series, changing the format to more of an action-shooter than a platform game. \n\nAs Stanley the Bugman, players are positioned under Donkey Kong, who has taken over a multi-level greenhouse.  Stanley's goal is to remove Donkey Kong from the greenhouse, but the big ape isn't willing to leave without a fight.\n\nDonkey Kong will agitate two beehives that are close to him to send down a swarm of angry Buzzbees, Beespies and destructive Queen Bees toward Stanley.  These insects, as well as caterpillars which creep down nearby vines are intent on destroying the flowers below Stanley.  Donkey Kong will also send down projectiles himself in an attempt to stop Stanley's attacks.  Stanley must jump between the levels and use his bugspray to repel the insects, and send Donkey Kong into the next area of the greenhouse.\n\nOnce Stanley pushes Donkey Kong high enough, a can of super bugspray will become available, allowing a larger shooting radius, and is able to send Donkey Kong up the vines faster.\n\nOnce Donkey Kong is sent through the three levels of the greenhouse, Donkey Kong will end up with a beehive on his head, and the levels start all over again.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Donkey%20Kong%20Country%203.gba"
-          },
-          "added": 1793033696712
-        },
-        {
           "title": "Donkey Kong Country",
           "longTitle": "Donkey Kong Country",
           "type": "gba",
@@ -96431,6 +96429,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Donkey%20Kong%20Country.gba"
+          },
+          "added": 1793033696712
+        },
+        {
+          "title": "Donkey Kong Country 3",
+          "longTitle": "Donkey Kong Country 3",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Donkey%20Kong%20Country%203%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Donkey%20Kong%20Country%203%20(USA).png",
+          "description": "Released in the arcades in 1983, Donkey Kong 3 is the third of the \"Donkey Kong\" arcade game series, changing the format to more of an action-shooter than a platform game. \n\nAs Stanley the Bugman, players are positioned under Donkey Kong, who has taken over a multi-level greenhouse.  Stanley's goal is to remove Donkey Kong from the greenhouse, but the big ape isn't willing to leave without a fight.\n\nDonkey Kong will agitate two beehives that are close to him to send down a swarm of angry Buzzbees, Beespies and destructive Queen Bees toward Stanley.  These insects, as well as caterpillars which creep down nearby vines are intent on destroying the flowers below Stanley.  Donkey Kong will also send down projectiles himself in an attempt to stop Stanley's attacks.  Stanley must jump between the levels and use his bugspray to repel the insects, and send Donkey Kong into the next area of the greenhouse.\n\nOnce Stanley pushes Donkey Kong high enough, a can of super bugspray will become available, allowing a larger shooting radius, and is able to send Donkey Kong up the vines faster.\n\nOnce Donkey Kong is sent through the three levels of the greenhouse, Donkey Kong will end up with a beehive on his head, and the levels start all over again.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Donkey%20Kong%20Country%203.gba"
           },
           "added": 1793033696712
         },
@@ -96500,19 +96511,6 @@
           "added": 1793033696712
         },
         {
-          "title": "FIFA Soccer 2004",
-          "longTitle": "FIFA Soccer 2004",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/FIFA%20Soccer%202004%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/FIFA%20Soccer%202004%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-          "description": "FIFA Soccer kicks its gameup a few notches with new installment, FIFA Soccer 2004. This year's action features more advanced levels of player detail and responsiveness. Play as one of the best players from 16 leagues and 350 teams, from Europe's super leagues to the Americas. Plus, a new Career Mode gives you the chance to take a team from the lower divisions, battle through ranks, sign new players, and turn them into champions. With immersive atmospheres, total realism with the world's premier clubs, and improved gameplay, FIFA Soccer 2004 looks to reach the goals of soccer fans.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/FIFA%20Soccer%202004.gba"
-          },
-          "added": 1793033696712
-        },
-        {
           "title": "Fairly OddParents!, The - Enter the Cleft",
           "longTitle": "Fairly OddParents!, The - Enter the Cleft",
           "type": "gba",
@@ -96522,6 +96520,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Fairly%20OddParents%21%2C%20The%20-%20Enter%20the%20Cleft.gba"
+          },
+          "added": 1793033696712
+        },
+        {
+          "title": "FIFA Soccer 2004",
+          "longTitle": "FIFA Soccer 2004",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/FIFA%20Soccer%202004%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/FIFA%20Soccer%202004%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+          "description": "FIFA Soccer kicks its gameup a few notches with new installment, FIFA Soccer 2004. This year's action features more advanced levels of player detail and responsiveness. Play as one of the best players from 16 leagues and 350 teams, from Europe's super leagues to the Americas. Plus, a new Career Mode gives you the chance to take a team from the lower divisions, battle through ranks, sign new players, and turn them into champions. With immersive atmospheres, total realism with the world's premier clubs, and improved gameplay, FIFA Soccer 2004 looks to reach the goals of soccer fans.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/FIFA%20Soccer%202004.gba"
           },
           "added": 1793033696712
         },
@@ -96604,19 +96615,6 @@
           "added": 1793033696713
         },
         {
-          "title": "Golden Sun - The Lost Age",
-          "longTitle": "Golden Sun - The Lost Age",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Golden%20Sun%20-%20The%20Lost%20Age%20(USA%2C%20Europe)%20(Virtual%20Console).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Golden%20Sun%20-%20The%20Lost%20Age%20(USA%2C%20Europe)%20(Virtual%20Console).png",
-          "description": "Following on from where Golden Sun left off, you play the role of Felix, another powerful magic user who has been given the task to complete the same mission that Isaac began: saving the world from total destruction at the hands of deadly mages.\n\nAlong with 40 hours of brand new gameplay and the ability to battle a friend in a 2 player battle mode, you can also transfer information from the original Golden Sun to The Lost Age, giving you an upperhand when former character return to the action.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Golden%20Sun%20-%20The%20Lost%20Age.gba"
-          },
-          "added": 1793033696713
-        },
-        {
           "title": "Golden Sun",
           "longTitle": "Golden Sun",
           "type": "gba",
@@ -96626,6 +96624,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Golden%20Sun.gba"
+          },
+          "added": 1793033696713
+        },
+        {
+          "title": "Golden Sun - The Lost Age",
+          "longTitle": "Golden Sun - The Lost Age",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Golden%20Sun%20-%20The%20Lost%20Age%20(USA%2C%20Europe)%20(Virtual%20Console).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Golden%20Sun%20-%20The%20Lost%20Age%20(USA%2C%20Europe)%20(Virtual%20Console).png",
+          "description": "Following on from where Golden Sun left off, you play the role of Felix, another powerful magic user who has been given the task to complete the same mission that Isaac began: saving the world from total destruction at the hands of deadly mages.\n\nAlong with 40 hours of brand new gameplay and the ability to battle a friend in a 2 player battle mode, you can also transfer information from the original Golden Sun to The Lost Age, giving you an upperhand when former character return to the action.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Golden%20Sun%20-%20The%20Lost%20Age.gba"
           },
           "added": 1793033696713
         },
@@ -96773,6 +96784,19 @@
           "added": 1793034522398
         },
         {
+          "title": "Incredibles, The - Rise of the Underminer",
+          "longTitle": "Incredibles, The - Rise of the Underminer (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Incredibles%2C%20The%20-%20Rise%20of%20the%20Underminer%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Incredibles%2C%20The%20-%20Rise%20of%20the%20Underminer%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt).png",
+          "description": "In the game based on the movie of the same name, you take control of Mr. Incredible when he is summoned to the island of Nomanisan for a secret assignment. The GBA version is a side-scrolling 2D beat-em-up. Initially, you can only play as Mr. Incredible but the other members of the family, along with Frozone, are playable in the later levels. The main buttons are used for basic attacks, combos and jumps, and the R button triggers special abilities known as \"incredi-moves\". Each member has a different special move: Mr. Incredible gets super strength, Dash runs faster, Violet has a force field and becomes invisible, and Helen can extend her arms. Using these depletes an additional meter on the screen. It is recharged by collecting icons and defeating enemies.\n\nNext to the icons used for incredi-moves, you can also collect band-aid to restore your health, extra lives, and frozone bottles. There are more than 30 levels, with a few chase sequences (playing as Dash), and familiar characters such as Syndrome, E and Bomb Voyage make an appearance. Both the enemies, carrying a variety of weapons, and the levels have a distinct hand-drawn, comic-book look, rather than mimicking the 3D visuals from the film. After completing a level, you receive a password to continue the next time.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/The%20Incredibles%20-%20Rise%20of%20the%20Underminer.gba"
+          },
+          "added": 1793035444306
+        },
+        {
           "title": "Iridion II",
           "longTitle": "Iridion II",
           "type": "gba",
@@ -96825,19 +96849,6 @@
           "added": 1793034522399
         },
         {
-          "title": "Kong - The 8th Wonder of the World",
-          "longTitle": "Kong - The 8th Wonder of the World (USA) (En,Fr,Es)",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Kong%20-%20The%208th%20Wonder%20of%20the%20World%20(USA)%20(En%2CFr%2CEs).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Kong%20-%20The%208th%20Wonder%20of%20the%20World%20(USA)%20(En%2CFr%2CEs).png",
-          "description": "Based off Peter Jackson's King Kong movie that was released in 2005, you are now able to play the movie.\n\nThe plot consist of film maker, Carl Denham wanting to make one of best movies.  He finds theater actress Ann Darrow and wants her to play the part of one of his characters.  Carl gets writer Jack Driscoll to finish Carl's script while they are traveling on a ship to an island that Carl believes to be real, but no one else does.  He plans to shoot his movie there.  Once they arrive at the island known as Skull Island, Ann is captured and now Carl, Jack, & the cast of Carl's movie goes out to find her.\n\nThis is a top-view game with cartoon-like visuals and some Legend Of Zelda type gameplay.  You start out with Jack, Carl, & Ann and at that point, you learn how to play the game in a short tutorial.  Jack has a machete and a tommy gun so that makes him the attacker against the creatures that lurk on Skull Island.  Carl has grenades.  You could attack enemies with it, but your suppose to use them for getting rocks out of the way that block the entrance of caves.  Ann (in the beginning) can heal Jack & Carl.  After Ann is captured, you have to play as Jack & Carl.\n\nYou can also play as King Kong a few times in the game.  They are short levels that consist of you playing as Kong in levels that are timed and that are like beat-em-up games we've seen in the past, and you slowly beat up the creatures that come after you.  You also get an energy boost when you defeat most of the enemies.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/King%20Kong%20-%20The%208th%20Wonder%20Of%20The%20World%20%28Europe%29.gba"
-          },
-          "added": 1793034522399
-        },
-        {
           "title": "Kingdom Hearts - Chain of Memories",
           "longTitle": "Kingdom Hearts - Chain of Memories",
           "type": "gba",
@@ -96877,6 +96888,19 @@
           "added": 1793034522399
         },
         {
+          "title": "Kong - The 8th Wonder of the World",
+          "longTitle": "Kong - The 8th Wonder of the World (USA) (En,Fr,Es)",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Kong%20-%20The%208th%20Wonder%20of%20the%20World%20(USA)%20(En%2CFr%2CEs).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Kong%20-%20The%208th%20Wonder%20of%20the%20World%20(USA)%20(En%2CFr%2CEs).png",
+          "description": "Based off Peter Jackson's King Kong movie that was released in 2005, you are now able to play the movie.\n\nThe plot consist of film maker, Carl Denham wanting to make one of best movies.  He finds theater actress Ann Darrow and wants her to play the part of one of his characters.  Carl gets writer Jack Driscoll to finish Carl's script while they are traveling on a ship to an island that Carl believes to be real, but no one else does.  He plans to shoot his movie there.  Once they arrive at the island known as Skull Island, Ann is captured and now Carl, Jack, & the cast of Carl's movie goes out to find her.\n\nThis is a top-view game with cartoon-like visuals and some Legend Of Zelda type gameplay.  You start out with Jack, Carl, & Ann and at that point, you learn how to play the game in a short tutorial.  Jack has a machete and a tommy gun so that makes him the attacker against the creatures that lurk on Skull Island.  Carl has grenades.  You could attack enemies with it, but your suppose to use them for getting rocks out of the way that block the entrance of caves.  Ann (in the beginning) can heal Jack & Carl.  After Ann is captured, you have to play as Jack & Carl.\n\nYou can also play as King Kong a few times in the game.  They are short levels that consist of you playing as Kong in levels that are timed and that are like beat-em-up games we've seen in the past, and you slowly beat up the creatures that come after you.  You also get an energy boost when you defeat most of the enemies.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/King%20Kong%20-%20The%208th%20Wonder%20Of%20The%20World%20%28Europe%29.gba"
+          },
+          "added": 1793034522399
+        },
+        {
           "title": "Lady Sia",
           "longTitle": "Lady Sia",
           "type": "gba",
@@ -96903,19 +96927,6 @@
           "added": 1793034522400
         },
         {
-          "title": "Lilo & Stitch 2 - Haemsterviel Havoc",
-          "longTitle": "Lilo & Stitch 2 - Haemsterviel Havoc",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc%20(USA).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc%20(USA).png",
-          "description": "Disney�s Lilo & Stitch 2: Hamsterviel Havoc is a platform shooter and strategy game with some kart racing levels. The game is based on the TV series and allows the player to play as Lilo and Stitch as well as other characters from the show. The plot revolves around rescuing Hamsterveil's experiments and eventually defeating Hamsterveil. \n\nYou play action parts of the game as Stitch, it is a Metal Slug style shooter, with double jumps and 8 directional shooting. Strategy/Puzzle parts of the game are played by the little girl Lilo. These involve using other experiments to help you make your way through the level. The experiments are other characters from the show that have special abilities like moving through electrical wires. The experiments can also be utilized by Stitch in later levels to fight enemies.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc.gba"
-          },
-          "added": 1793034522400
-        },
-        {
           "title": "Lilo & Stitch",
           "longTitle": "Lilo & Stitch",
           "type": "gba",
@@ -96925,6 +96936,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Lilo%20%26%20Stitch.gba"
+          },
+          "added": 1793034522400
+        },
+        {
+          "title": "Lilo & Stitch 2 - Haemsterviel Havoc",
+          "longTitle": "Lilo & Stitch 2 - Haemsterviel Havoc",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc%20(USA).png",
+          "description": "Disney�s Lilo & Stitch 2: Hamsterviel Havoc is a platform shooter and strategy game with some kart racing levels. The game is based on the TV series and allows the player to play as Lilo and Stitch as well as other characters from the show. The plot revolves around rescuing Hamsterveil's experiments and eventually defeating Hamsterveil. \n\nYou play action parts of the game as Stitch, it is a Metal Slug style shooter, with double jumps and 8 directional shooting. Strategy/Puzzle parts of the game are played by the little girl Lilo. These involve using other experiments to help you make your way through the level. The experiments are other characters from the show that have special abilities like moving through electrical wires. The experiments can also be utilized by Stitch in later levels to fight enemies.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc.gba"
           },
           "added": 1793034522400
         },
@@ -97044,6 +97068,19 @@
           "added": 1793034522403
         },
         {
+          "title": "Mega Man Zero",
+          "longTitle": "Mega Man Zero",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Mega%20Man%20Zero%20(USA%2C%20Europe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Mega%20Man%20Zero%20(USA%2C%20Europe).png",
+          "description": "It's your mission to help the exiled scientist Ciel discover the source of a new reploid energy! Play as Mega Man's pal Zero, the reploid from the Mega Man X series turned good by the infectious Sigma Virus and 100 years of sleep. Conquer your adversaries and find the energy source... or risk ultimate defeat. It's up to you to defend good from the destructive powers in the universe.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Mega%20Man%20Zero.gba"
+          },
+          "added": 1793034522404
+        },
+        {
           "title": "Mega Man Zero 2",
           "longTitle": "Mega Man Zero 2",
           "type": "gba",
@@ -97083,19 +97120,6 @@
           "added": 1793034522403
         },
         {
-          "title": "Mega Man Zero",
-          "longTitle": "Mega Man Zero",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Mega%20Man%20Zero%20(USA%2C%20Europe).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Mega%20Man%20Zero%20(USA%2C%20Europe).png",
-          "description": "It's your mission to help the exiled scientist Ciel discover the source of a new reploid energy! Play as Mega Man's pal Zero, the reploid from the Mega Man X series turned good by the infectious Sigma Virus and 100 years of sleep. Conquer your adversaries and find the energy source... or risk ultimate defeat. It's up to you to defend good from the destructive powers in the universe.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Mega%20Man%20Zero.gba"
-          },
-          "added": 1793034522404
-        },
-        {
           "title": "Metal Slug Advance",
           "longTitle": "Metal Slug Advance",
           "type": "gba",
@@ -97133,17 +97157,6 @@
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Metroid%20Fusion.gba"
           },
           "added": 1793034522404
-        },
-        {
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Moemon%20-%20Fire%20Red.gba"
-          },
-          "type": "gba",
-          "title": " Moemon Fire Red",
-          "added": 1793034522404,
-          "longTitle": " Moemon Fire Red",
-          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTziVVXHpwQWBlzK7hDXIXZhCQ9FrweY67wchJUlNE-aA&s=10",
-          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnMTeoAioP2rxuL-Ro5iRRGj8G1JwVrQd_X0JVPGRQ4Q&s=10"
         },
         {
           "props": {
@@ -97362,6 +97375,17 @@
           "added": 1793035444295
         },
         {
+          "title": "Pokemon  Water Blue",
+          "longTitle": "Pokemon - Water Blue",
+          "type": "gba",
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pokemon%20-%20Water%20Blue.gba"
+          },
+          "added": 1793035444296,
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-NY5XvxVhgQkSaT0S3K0GKnO0fb5-FsTUyidvrbJow&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUm-TPmqmijKs3lobE0SV0nZkyC_uzZteAR3bRivIO7Q&s=10"
+        },
+        {
           "title": "Pokemon - AshGray 4.5.3",
           "longTitle": "Pokemon - AshGray 4.5.3",
           "type": "gba",
@@ -97412,17 +97436,6 @@
           "backgroundPixelated": true
         },
         {
-          "title": "Pokemon New Hoenn",
-          "longTitle": "Pokemon - New Hoenn",
-          "type": "gba",
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pokemon%20-%20New%20Hoenn.gba"
-          },
-          "added": 1793035444296,
-          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWTHoBfH48eoM8v_lF8AC_JNN070qLmwqWT-nPHPGTIg&s=10",
-          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMddaRBtkYgHctwY4EmO_32m_B0kyRSCa7n1_zd9AgKA&s=10"
-        },
-        {
           "title": "Pokemon - Ruby Version (Rev 2)",
           "longTitle": "Pokemon - Ruby Version (Rev 2)",
           "type": "gba",
@@ -97449,15 +97462,14 @@
           "added": 1793035444296
         },
         {
-          "title": "Pokemon  Water Blue",
-          "longTitle": "Pokemon - Water Blue",
-          "type": "gba",
           "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pokemon%20-%20Water%20Blue.gba"
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pok%C3%A9mon%20Blue%20Stars%202.gba"
           },
-          "added": 1793035444296,
-          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-NY5XvxVhgQkSaT0S3K0GKnO0fb5-FsTUyidvrbJow&s=10",
-          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUm-TPmqmijKs3lobE0SV0nZkyC_uzZteAR3bRivIO7Q&s=10"
+          "type": "gba",
+          "title": "Pokémon Blue Stars 2",
+          "added": 1793035444299,
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhYHG-4ixsXJd5MHRYdI9X2bNArPX6Mgw4A7XtZepTg&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMSYbyT34vrQR7ckVA4Eql7Gx7aIpMotyTqCrIwUM-Ag&s=10"
         },
         {
           "props": {
@@ -97479,6 +97491,16 @@
           "added": 1793035444297,
           "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3EDKofACQf4TLdjnN_aLnngvwnGYe9_G59fR2SMxWOg&s=10",
           "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqOFtfKMXSQQ_ZUSvOFMYez94bSyGSkxriLVFo-mCIBg&s=10"
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pok%C3%A9mon%20Legendary.gba"
+          },
+          "type": "gba",
+          "title": "Pokémon Legendary",
+          "added": 1793035444299,
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5_Crqw_Ovx_BaCGKYhBukj7bmE5PBJA0eAkzdYvK3Fw&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuga9qRqlZA5YF6YqL6C8fkFFhVsPH9ZVJUrpRfkLAyw&s=10"
         },
         {
           "props": {
@@ -97522,6 +97544,17 @@
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pokemon%20Mystery%20Dungeon%20-%20Red%20Rescue%20Team.gba"
           },
           "added": 1793035444298
+        },
+        {
+          "title": "Pokemon New Hoenn",
+          "longTitle": "Pokemon - New Hoenn",
+          "type": "gba",
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pokemon%20-%20New%20Hoenn.gba"
+          },
+          "added": 1793035444296,
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWTHoBfH48eoM8v_lF8AC_JNN070qLmwqWT-nPHPGTIg&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMddaRBtkYgHctwY4EmO_32m_B0kyRSCa7n1_zd9AgKA&s=10"
         },
         {
           "props": {
@@ -97582,26 +97615,6 @@
           "added": 1793035444299,
           "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-p6GIYBb-HioX9o4uda2bIT_-5XyTcFQbgBEggvGOgA&s=10",
           "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDf3qhqiot6CRMHPCAdAOmwDJn9ToBqkKgeCP5AI-PKQ&s=10"
-        },
-        {
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pok%C3%A9mon%20Blue%20Stars%202.gba"
-          },
-          "type": "gba",
-          "title": "Pokémon Blue Stars 2",
-          "added": 1793035444299,
-          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhYHG-4ixsXJd5MHRYdI9X2bNArPX6Mgw4A7XtZepTg&s=10",
-          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMSYbyT34vrQR7ckVA4Eql7Gx7aIpMotyTqCrIwUM-Ag&s=10"
-        },
-        {
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Pok%C3%A9mon%20Legendary.gba"
-          },
-          "type": "gba",
-          "title": "Pokémon Legendary",
-          "added": 1793035444299,
-          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5_Crqw_Ovx_BaCGKYhBukj7bmE5PBJA0eAkzdYvK3Fw&s=10",
-          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuga9qRqlZA5YF6YqL6C8fkFFhVsPH9ZVJUrpRfkLAyw&s=10"
         },
         {
           "title": "Prince of Persia - The Sands of Time",
@@ -97733,19 +97746,6 @@
           "added": 1793035444302
         },
         {
-          "title": "Shaman King - Master of Spirits 2",
-          "longTitle": "Shaman King - Master of Spirits 2",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Shaman%20King%20-%20Master%20of%20Spirits%202%20(USA).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Shaman%20King%20-%20Master%20of%20Spirits%202%20(USA).png",
-          "description": "Sequel to the original Shaman King: Master of Spirits, you once again take the role of Yoh Asakura as you attempt to save all your friends and fellow shamans from Zeke's Fire Spirit, who is devouring the soul of everyone in Dobie Village, where the Shaman Tournament is to take place.\n\nIt's up to you to figure out a way to save your friends and foes, and defeat Zeke before he steals the title of Shaman King from your hands!",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shaman%20King%20-%20Master%20of%20Spirits%202.gba"
-          },
-          "added": 1793035444302
-        },
-        {
           "title": "Shaman King - Master of Spirits",
           "longTitle": "Shaman King - Master of Spirits",
           "type": "gba",
@@ -97755,6 +97755,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shaman%20King%20-%20Master%20of%20Spirits.gba"
+          },
+          "added": 1793035444302
+        },
+        {
+          "title": "Shaman King - Master of Spirits 2",
+          "longTitle": "Shaman King - Master of Spirits 2",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Shaman%20King%20-%20Master%20of%20Spirits%202%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Shaman%20King%20-%20Master%20of%20Spirits%202%20(USA).png",
+          "description": "Sequel to the original Shaman King: Master of Spirits, you once again take the role of Yoh Asakura as you attempt to save all your friends and fellow shamans from Zeke's Fire Spirit, who is devouring the soul of everyone in Dobie Village, where the Shaman Tournament is to take place.\n\nIt's up to you to figure out a way to save your friends and foes, and defeat Zeke before he steals the title of Shaman King from your hands!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shaman%20King%20-%20Master%20of%20Spirits%202.gba"
           },
           "added": 1793035444302
         },
@@ -97772,19 +97785,6 @@
           "added": 1793035444302
         },
         {
-          "title": "Shining Soul II",
-          "longTitle": "Shining Soul II",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Shining%20Soul%20II%20(USA).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Shining%20Soul%20II%20(USA).png",
-          "description": "As monsters begin to appear in the kingdom Klantol, King Marcel announces a grand tournament at the coliseum to find a hero that can protect the country. Now, as a mighty Brawler, Priestess, Dark Wizard, or Ninja, you must accept the king's challenge. Each character has certain strengths and weaknesses that can mean the difference between victory and defeat in single-player, multiplayer, or cooperative multiplayer modes. In addition to valuable weapons and armor, you can equip your party with Force Links, which, when combined, create a Shining Force--a powerful weapon capable of decimating the enemy forces.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shining%20Soul%20II.gba"
-          },
-          "added": 1793035444302
-        },
-        {
           "title": "Shining Soul",
           "longTitle": "Shining Soul",
           "type": "gba",
@@ -97796,6 +97796,19 @@
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shining%20Soul.gba"
           },
           "added": 1793035444303
+        },
+        {
+          "title": "Shining Soul II",
+          "longTitle": "Shining Soul II",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Shining%20Soul%20II%20(USA).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Shining%20Soul%20II%20(USA).png",
+          "description": "As monsters begin to appear in the kingdom Klantol, King Marcel announces a grand tournament at the coliseum to find a hero that can protect the country. Now, as a mighty Brawler, Priestess, Dark Wizard, or Ninja, you must accept the king's challenge. Each character has certain strengths and weaknesses that can mean the difference between victory and defeat in single-player, multiplayer, or cooperative multiplayer modes. In addition to valuable weapons and armor, you can equip your party with Force Links, which, when combined, create a Shining Force--a powerful weapon capable of decimating the enemy forces.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Shining%20Soul%20II.gba"
+          },
+          "added": 1793035444302
         },
         {
           "props": {
@@ -97837,6 +97850,18 @@
           "added": 1793035444303
         },
         {
+          "title": "SpongeBob and Friends - Attack of the Toybots",
+          "longTitle": "SpongeBob and Friends - Attack of the Toybots",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots%20(Europe)%20(En%2CDe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots%20(Europe)%20(En%2CDe).png",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots.gba"
+          },
+          "added": 1793035444304
+        },
+        {
           "title": "SpongeBob SquarePants - SuperSponge",
           "longTitle": "SpongeBob SquarePants - SuperSponge",
           "type": "gba",
@@ -97848,18 +97873,6 @@
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/SpongeBob%20SquarePants%20-%20SuperSponge.gba"
           },
           "added": 1793035444303
-        },
-        {
-          "title": "SpongeBob and Friends - Attack of the Toybots",
-          "longTitle": "SpongeBob and Friends - Attack of the Toybots",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots%20(Europe)%20(En%2CDe).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots%20(Europe)%20(En%2CDe).png",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/SpongeBob%20and%20Friends%20-%20Attack%20of%20the%20Toybots.gba"
-          },
-          "added": 1793035444304
         },
         {
           "title": "Spyro Orange - The Cortex Conspiracy",
@@ -97927,19 +97940,6 @@
           "added": 1793035444305
         },
         {
-          "title": "Super Mario Advance 2 - Super Mario World",
-          "longTitle": "Super Mario Advance 2 - Super Mario World",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
-          "description": "This game consists of Super Mario Bros. 2 and Mario Bros. together in one Pak.  There's all the running, jumping, and veggie-flinging from the original Super Mario Bros. 2, plus new enemies and bigger items.  In the updated arcade classic Mario Bros., you can work together or have a brawl bumping off baddies and collecting coins.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World.gba"
-          },
-          "added": 1793035444305
-        },
-        {
           "title": "Super Mario Advance",
           "longTitle": "Super Mario Advance",
           "type": "gba",
@@ -97949,6 +97949,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Super%20Mario%20Advance.gba"
+          },
+          "added": 1793035444305
+        },
+        {
+          "title": "Super Mario Advance 2 - Super Mario World",
+          "longTitle": "Super Mario Advance 2 - Super Mario World",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
+          "description": "This game consists of Super Mario Bros. 2 and Mario Bros. together in one Pak.  There's all the running, jumping, and veggie-flinging from the original Super Mario Bros. 2, plus new enemies and bigger items.  In the updated arcade classic Mario Bros., you can work together or have a brawl bumping off baddies and collecting coins.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World.gba"
           },
           "added": 1793035444305
         },
@@ -97975,19 +97988,6 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Sword%20of%20Mana%20%28Europe%29.gba"
-          },
-          "added": 1793035444305
-        },
-        {
-          "title": "TMNT",
-          "longTitle": "TMNT",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/TMNT%20(USA)%20(En%2CFr%2CEs).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/TMNT%20(USA)%20(En%2CFr%2CEs).png",
-          "description": "Over the top Ninja Action!\n\nUse acrobatic moves and extreme fighting skills to unite the Turtles and save the City. Use special weapons, such as deadly ninja starts, and unique tag-team moves. Play the famous TMNT characters, each with his own fighting style. Take on the big bosses from the TMNT movie.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/TMNT.gba"
           },
           "added": 1793035444305
         },
@@ -98066,19 +98066,6 @@
           "added": 1793035444306,
           "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl2YSYbYMp5WKO_Xq6sz_VStPYRV1MPPi3LliTZv7l-Q&s=10",
           "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUYZYfoW1OR9TFHHQbNW60j6318O-HRS47ToBk_f4VTQ&s=10"
-        },
-        {
-          "title": "Incredibles, The - Rise of the Underminer",
-          "longTitle": "Incredibles, The - Rise of the Underminer (Europe) (En,Fr,De,Es,It,Nl,Pt)",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Incredibles%2C%20The%20-%20Rise%20of%20the%20Underminer%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Incredibles%2C%20The%20-%20Rise%20of%20the%20Underminer%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt).png",
-          "description": "In the game based on the movie of the same name, you take control of Mr. Incredible when he is summoned to the island of Nomanisan for a secret assignment. The GBA version is a side-scrolling 2D beat-em-up. Initially, you can only play as Mr. Incredible but the other members of the family, along with Frozone, are playable in the later levels. The main buttons are used for basic attacks, combos and jumps, and the R button triggers special abilities known as \"incredi-moves\". Each member has a different special move: Mr. Incredible gets super strength, Dash runs faster, Violet has a force field and becomes invisible, and Helen can extend her arms. Using these depletes an additional meter on the screen. It is recharged by collecting icons and defeating enemies.\n\nNext to the icons used for incredi-moves, you can also collect band-aid to restore your health, extra lives, and frozone bottles. There are more than 30 levels, with a few chase sequences (playing as Dash), and familiar characters such as Syndrome, E and Bomb Voyage make an appearance. Both the enemies, carrying a variety of weapons, and the levels have a distinct hand-drawn, comic-book look, rather than mimicking the 3D visuals from the film. After completing a level, you receive a password to continue the next time.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/The%20Incredibles%20-%20Rise%20of%20the%20Underminer.gba"
-          },
-          "added": 1793035444306
         },
         {
           "title": "The Incredibles",
@@ -98185,6 +98172,19 @@
           "added": 1793035444308
         },
         {
+          "title": "TMNT",
+          "longTitle": "TMNT",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/TMNT%20(USA)%20(En%2CFr%2CEs).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/TMNT%20(USA)%20(En%2CFr%2CEs).png",
+          "description": "Over the top Ninja Action!\n\nUse acrobatic moves and extreme fighting skills to unite the Turtles and save the City. Use special weapons, such as deadly ninja starts, and unique tag-team moves. Play the famous TMNT characters, each with his own fighting style. Take on the big bosses from the TMNT movie.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/TMNT.gba"
+          },
+          "added": 1793035444305
+        },
+        {
           "title": "Tom Clancy's Rainbow Six - Rogue Spear",
           "longTitle": "Tom Clancy's Rainbow Six - Rogue Spear",
           "type": "gba",
@@ -98198,19 +98198,6 @@
           "added": 1793035444308
         },
         {
-          "title": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
-          "longTitle": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
-          "type": "gba",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Tom%20Clancy's%20Splinter%20Cell%20-%20Pandora%20Tomorrow%20(USA)%20(En%2CFr%2CEs).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Tom%20Clancy's%20Splinter%20Cell%20-%20Pandora%20Tomorrow%20(USA)%20(En%2CFr%2CEs).png",
-          "description": "The hand-held version features the same story as its console cousins, but tells it in a completely different way using a side-scrolling view with 22 different objectives and new locations to play in. The same stealth maneuvers can be used in this one as well: using shadows to hide, sneaking around, using human shields, forcing suspects to talk and even hide behind objects.\n\nNight and Thermal vision can be used at any time and features three different scope views: Camera Shoot, Sniper and Laser Mic.  Things like rappelling from rooftops and lock picking are still a part of the game, but is done in the form of mini-games.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Tom%20Clancy%27s%20Splinter%20Cell%20-%20Pandora%20Tomorrow.gba"
-          },
-          "added": 1793035444308
-        },
-        {
           "title": "Tom Clancy's Splinter Cell",
           "longTitle": "Tom Clancy's Splinter Cell",
           "type": "gba",
@@ -98220,6 +98207,19 @@
           "backgroundPixelated": true,
           "props": {
             "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Tom%20Clancy%27s%20Splinter%20Cell.gba"
+          },
+          "added": 1793035444308
+        },
+        {
+          "title": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
+          "longTitle": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
+          "type": "gba",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Snaps/output/Tom%20Clancy's%20Splinter%20Cell%20-%20Pandora%20Tomorrow%20(USA)%20(En%2CFr%2CEs).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-gba-images/master/Named_Titles/resized/Tom%20Clancy's%20Splinter%20Cell%20-%20Pandora%20Tomorrow%20(USA)%20(En%2CFr%2CEs).png",
+          "description": "The hand-held version features the same story as its console cousins, but tells it in a completely different way using a side-scrolling view with 22 different objectives and new locations to play in. The same stealth maneuvers can be used in this one as well: using shadows to hide, sneaking around, using human shields, forcing suspects to talk and even hide behind objects.\n\nNight and Thermal vision can be used at any time and features three different scope views: Camera Shoot, Sniper and Laser Mic.  Things like rappelling from rooftops and lock picking are still a part of the game, but is done in the form of mini-games.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://archive.org/download/kingdom-hearts-chain-of-memories_202610/Tom%20Clancy%27s%20Splinter%20Cell%20-%20Pandora%20Tomorrow.gba"
           },
           "added": 1793035444308
         },
@@ -99937,22 +99937,6 @@
           "backgroundPixelated": true,
           "longTitle": "Driver  You Are the Wheelman",
           "added": 1778456427643
-        },
-        {
-          "props": {
-            "uid": "31ce35d2-e1ad-40b3-a3e3-f4952b133a4f",
-            "discs": [
-              "https://gam.onl/user/psx/roms/Driver%202%20(USA).disk2"
-            ]
-          },
-          "type": "psx",
-          "longTitle": "Driver 2 ",
-          "title": "Driver 2",
-          "description": "You are an undercover driver, trying to survive amidst an international war between American and Brazilian gangs. The action takes you to Chicago, Las Vegas, Rio and Havana, all of which are depicted in detail, with curved roads added from the first game.\n\nAs before, you have full control over the car as it storms around the streets. A new feature is the ability to get out of the car, and carjack others. This is especially useful when you have fallen victim to the advanced damage modeling.\n\nThere is a full sequence of missions to complete, as well as some pre-set challenges and a Free Driving mode allowing you to explore at your leisure.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Driver%202%20(USA)%20(Demo).png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Driver%202%20(USA)%20(Demo).png",
-          "backgroundPixelated": true,
-          "added": 1749948171198
         },
         {
           "props": {
@@ -103451,7 +103435,7 @@
           "type": "beetle-psx",
           "title": "World Soccer Winning Eleven",
           "description": "",
-          "thumbnail": "",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfK9dwnh2V8v6IYq1Lzvm5b0VvLmFmYH8r0tuMv4h20g&s=10",
           "background": "https://th.bing.com/th/id/OIP.7mNn6iQ3ud8iGvLjEgX9lQHaEK?w=315&h=180&c=7&r=0&o=7&pid=1.7&rm=3",
           "longTitle": "World Soccer Winning Eleven",
           "added": 1790646463157
@@ -103550,6 +103534,106 @@
           "backgroundPixelated": true,
           "longTitle": "Yu-Gi-Oh! Forbidden Memories",
           "added": 1748706016398
+        },
+        {
+          "props": {
+            "uid": "12f6240c-9f76-423a-8efb-6573fc12ef64",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Driver%202%20%28USA%29%20%28Disc%201%29.chd",
+              "https://archive.org/download/psx-chd-roms-d/Driver%202%20%28USA%29%20%28Disc%202%29.chd"
+            ],
+            "sbi": [
+              ""
+            ]
+          },
+          "type": "psx",
+          "title": "Driver 2 Disco 1 & 2",
+          "description": "You are an undercover driver, trying to survive amidst an international war between American and Brazilian gangs. The action takes you to Chicago, Las Vegas, Rio and Havana, all of which are depicted in detail, with curved roads added from the first game.\n\nAs before, you have full control over the car as it storms around the streets. A new feature is the ability to get out of the car, and carjack others. This is especially useful when you have fallen victim to the advanced damage modeling.\n\nThere is a full sequence of missions to complete, as well as some pre-set challenges and a Free Driving mode allowing you to explore at your leisure.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Driver%202%20(USA)%20(Demo).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Driver%202%20(USA)%20(Demo).png",
+          "backgroundPixelated": true,
+          "longTitle": "Driver 2 Disco 1 & 2",
+          "added": 1796088099120
+        },
+        {
+          "props": {
+            "uid": "3f82b269-9a24-4e57-8a14-ddeec7394ed3",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Dragon%20Valor%20%28Europe%29%20%28Disc%201%29.chd",
+              "https://archive.org/download/psx-chd-roms-d/Dragon%20Valor%20%28Europe%29%20%28Disc%202%29.chd"
+            ]
+          },
+          "type": "psx",
+          "title": "Dragon Valor",
+          "description": "Dragon Valor is a hack-and-slash medieval action game with some light rpg and puzzle-solving touches.\n\nYou control a series of generations of Dragon Valors, who are the wielders of the Dragon Valor sword, the only weapon that can kill the evil dragons plaguing your land. Using your sword and a series of magical spells, you'll progress through a plot that spans several generations in which you'll have to rid the land of dragons as a character, and then take on the role of his descendant whose skills depend on the actions and the power-up items you took in the earlier generation.\n\nThe game touts 2 different endings, as well as a character gallery as a bonus for finishing the game.",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb_UphSKGU0U7UfGTD0K-B4GXuELrXDRikAFZUzQgLQA&s=10",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Dragon%20Valor%20(Europe)%20(Disc%201).png",
+          "backgroundPixelated": true,
+          "longTitle": "Dragon Valor Disco 1 & 2",
+          "added": 1796089085760
+        },
+        {
+          "props": {
+            "uid": "63d4c00a-ec85-4e64-9a78-9da064cad00d",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Dragon%20Ball%20-%20Final%20Bout%20%28Europe%29.chd"
+            ]
+          },
+          "type": "psx",
+          "title": "Dragon Ball - Final Bout",
+          "description": "",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Dragon%20Ball%20-%20Final%20Bout%20(Europe).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Dragon%20Ball%20-%20Final%20Bout%20(Europe).png",
+          "backgroundPixelated": true,
+          "longTitle": "Dragon Ball - Final Bout",
+          "added": 1796089214808
+        },
+        {
+          "props": {
+            "uid": "f809a18c-8ccf-4627-b45f-654c1398a708",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Dragon%20Ball%20Z%20-%20Idainaru%20Dragon%20Ball%20Densetsu%20%28Japan%29.chd"
+            ]
+          },
+          "type": "psx",
+          "title": "Dragon Ball Z - Idai naru Dragon Ball Densetsu",
+          "description": "",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeErIwlt05Pu0G49iC6Wa9YEvub1V89tdyA9lB2VdoA&s=10",
+          "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFXh-iWqG4LDLH6y4be_0KW8jvyQB3sK2mz17iwIiHHQ&s=10",
+          "longTitle": "Dragon Ball Z - Idai naru Dragon Ball Densetsu",
+          "added": 1796089263746
+        },
+        {
+          "props": {
+            "uid": "c880b839-5745-48ab-a736-21f54f3e711d",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20%28USA%29.chd"
+            ]
+          },
+          "type": "psx",
+          "title": "Dragon Ball Z - Ultimate Battle 22",
+          "description": "Dragon Ball Z Ultimate Battle 22 was published and developed by Bandai. This 2D fighting game is based on the Dragon Ball cartoons and movies, and is the first of the many Dragon Ball based fighting games. Fighting is fast paced and features many special moves for each and every character.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20(Europe).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20(Europe).png",
+          "backgroundPixelated": true,
+          "longTitle": "Dragon Ball Z - Ultimate Battle 22",
+          "added": 1796089283836
+        },
+        {
+          "props": {
+            "uid": "c03ec535-b06c-4fe8-ae4e-4d6882c2229a",
+            "discs": [
+              "https://archive.org/download/psx-chd-roms-d/Disney%20Tarzan%20%28Spain%29.chd"
+            ]
+          },
+          "type": "psx",
+          "title": "Disney's Tarzan",
+          "description": "We could call it a platform game if it wasn't 3D, but it still looks like a platform game. Much alike to \"Lion King\" only seeable made of polygons. This little arcade game puts you in a role of Tarzan, a soon-to-be king of the jungle, leads you to a bunch of quest levels where you can collect coins, map pieces, 'TARZAN' letters and other stuff, as well as call you monkey friend from time to time that'll give you a brief explanation of things flyin' around. After each completed level, there will be a brief animations that they've probably taken from Disney's cartoon.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Disney's%20Tarzan%20(Europe).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Disney's%20Tarzan%20(Europe).png",
+          "backgroundPixelated": true,
+          "longTitle": "Disney's Tarzan",
+          "added": 1796089661130
         }
       ]
     },
