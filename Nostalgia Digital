@@ -23997,31 +23997,6 @@
           "added": 1796155652830
         },
         {
-          "title": "BattleSphere Gold",
-          "longTitle": "BattleSphere Gold (World)",
-          "type": "jaguar",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/BattleSphere%20Gold%20(World).png",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/BattleSphere%20Gold%20(World).png",
-          "description": "A second version of the game, titled BattleSphere Gold, was first released on March 15, 2002. This release came in a transparent cartridge, featuring several updates and additions not found within the original version such as new animations, a reworked menu screen system, bug fixes and more, in addition to containing the JUGS (Jaguar Unmodified Game Server) to aid in homebrew development for the system.",
-          "backgroundPixelated": true,
-          "props": {
-            "rom": "https://archive.org/download/atari-jaguar-no-intro_unzipped/Battle%20Sphere%20Gold%20%28World%29.zip",
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "descriptions": {},
-            "disableFastBlitter": false
-          },
-          "added": 1796155652830
-        },
-        {
           "title": "Breakout 2000",
           "longTitle": "Breakout 2000 (USA, Europe)",
           "type": "jaguar",
@@ -25477,7 +25452,7 @@
           "added": 1796155652837
         }
       ],
-      "background": "https://www.dropbox.com/scl/fi/jkidybrp68i2kzyo2yn8b/atari-jaguar-fundo.png?rlkey=kwel2p5toe0em3mwr732e8dfb&dl=0",
+      "background": "https://www.dropbox.com/scl/fi/jkidybrp68i2kzyo2yn8b/atari-jaguar-fundo.png?rlkey=kwel2p5toe0em3mwr732e8dfb&dl=1",
       "thumbnail": "https://archive.org/download/image_20260510_1940/atari%20jaguar%20frente.png"
     },
     {
@@ -84935,6 +84910,19 @@
           "added": 1788984639475
         },
         {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Moon.zip"
+          },
+          "type": "nds",
+          "title": "Gaia's Moon",
+          "description": "Something strange is causing changes to the balance of energy in the life-prolonging Gaia.\r\n\r\nTo discover the cause, you must play the role of Atreyu and grab his magical cane, Milo - tapping into its power to fly into action.\r\n\r\nBut be careful! The whole planet has gone mad and chaos threatens to take control...",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Gaia's%20Moon.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Gaia's%20Moon.png",
+          "backgroundPixelated": true,
+          "longTitle": "Moon",
+          "added": 1796163551821
+        },
+        {
           "title": "Gardening Mama",
           "longTitle": "Gardening Mama",
           "type": "nds",
@@ -85052,6 +85040,19 @@
           "added": 1788811745737
         },
         {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Knights%20in%20the%20Nightmare.zip"
+          },
+          "type": "nds",
+          "title": "Knights in the Nightmare",
+          "description": "Somewhere between heaven and the underworld--in the center of a quiet lake--stood an ancient castle known as Aventheim. One night, without warning, denizens of the netherworld emerged and slaughtered the kingdom; nary a soul was left alive. Within an abandoned, long-forgotten church deep in the woods, a wisp is set free. Bereft of memory, it is drawn toward a monster-infested castle and re-awakens the souls of vanquished knights, leading them back towards the fallen stronghold to confront the very forces of evil that took their lives.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Knights%20in%20the%20Nightmare.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Knights%20in%20the%20Nightmare.png",
+          "backgroundPixelated": true,
+          "longTitle": "Knights in the Nightmare",
+          "added": 1796163234527
+        },
+        {
           "title": "Konami Classics Series: Arcade Hits",
           "longTitle": "Konami Classics Series: Arcade Hits",
           "type": "nds",
@@ -85063,6 +85064,58 @@
             "rom": "https://archive.org/download/nds-collection/Konami%20Classics%20Series%20-%20Arcade%20Hits.zip"
           },
           "added": 1788984957624
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Last%20Window%20-%20The%20Secret%20of%20Cape%20West.zip"
+          },
+          "type": "nds",
+          "title": "Last Window: The Secret of Cape West",
+          "description": "Los Angeles, 1955: A man has broken into a safe. A mysterious figure then enters the room, aims a gun at him, and fires. The victim collapses, dead. He drops a diamond which he removed from the safe, and a photograph of a man and a young boy lies next to it.\r\n1967: A woman is slouched over a table, apparently dead, in a room in the Hotel Cape West. A man is seen leaving the room.\r\n1980: Kyle Hyde speaks on the phone with Ed Vincent, his boss at Red Crown, who fires him. He travels to the Cape West Apartments, where he lives. Just before he enters the building, he notices a mysterious woman wearing a hat and sunglasses. Soon afterwords, he discovers that the Cape West Apartments are to be demolished at the end of the month, and all the tenants are vacating. As he opens his apartment door, he notices a letter that tells him to find out what secrets the apartments hold, and an object known as the \"Scarlet Star.\" Thus begins Last Window: The Secret of Cape West.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Last%20Window_%20The%20Secret%20of%20Cape%20West.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Last%20Window_%20The%20Secret%20of%20Cape%20West.png",
+          "backgroundPixelated": true,
+          "longTitle": "Last Window: The Secret of Cape West",
+          "added": 1796163272509
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Legacy%20of%20Ys%20-%20Books%20I%20%26%20II.zip"
+          },
+          "type": "nds",
+          "title": "Legacy of Ys: Books I & II",
+          "description": "Two of gaming's all-time classics are reborn on DS. Stories tell of a land of yore, now shrouded by centuries of time forgotten, called Ys. Despite its great knowledge, endless wealth, and bountiful prosperity, a sudden and unexpected cataclysm devastated the realm. Soon, its memory had faded completely from the minds of man. Centuries later, a young adventurer named Adol set sail to explore the world and leave his mark on history. During his travels, he learned of the tragic tale of Esteria, a once prosperous island now inexplicably engulfed by a crippling storm. Adol plotted a course for the besieged isle, curious to unravel the mystery... Available to North American audiences for the first time, this ultimate translation delivers the most substantial version of the famous Ys story ever made. Two games in one, Ys was released separately overseas, but North American gamers get them together. One of the longest-running, most beloved action RPGs of all-time, Ys has features exclusive to DS including 3D graphics, multiplayer, touch support, and more.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Legacy%20of%20Ys_%20Books%20I%20%26%20II.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Legacy%20of%20Ys_%20Books%20I%20%26%20II.png",
+          "backgroundPixelated": true,
+          "longTitle": "Legacy of Ys: Books I & II",
+          "added": 1796163314297
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/LEGO%20Batman%202%20-%20DC%20Super%20Heroes.zip"
+          },
+          "type": "nds",
+          "title": "LEGO Batman 2: DC Super Heroes",
+          "description": "LEGO Batman 2: DC Super Heroes is an action game and the sequel to LEGO Batman: The Videogame. Just like the first game it draws elements from the Batman universe but built entirely in LEGO-style bricks. It starts when a \"Man of the Year\" award ceremony in Gotham City is interrupted by the Joker and a gang of bandits. Bruce Wayne is a candidate for the award and changes into Batman to pursue them, teaming up with members of the Justice League.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/LEGO%20Batman%202_%20DC%20Super%20Heroes.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/LEGO%20Batman%202_%20DC%20Super%20Heroes.png",
+          "backgroundPixelated": true,
+          "longTitle": "LEGO Batman 2: DC Super Heroes",
+          "added": 1796163338751
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Lost%20in%20Blue.zip"
+          },
+          "type": "nds",
+          "title": "Lost in Blue",
+          "description": "Lost in Blue lets you follow a girl and a boy who are stranded on a seemingly uninhabited island. While planning their escape, the two learn survival skills, such as hunting, gathering food, and building tools. You can play the game first as the boy, and then play as the girl for a completely different experience. To survive in this adventure, you'll need to learn how to share responsibilities with your partner.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Lost%20in%20Blue.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Lost%20in%20Blue.png",
+          "backgroundPixelated": true,
+          "longTitle": "Lost in Blue",
+          "added": 1796163367905
         },
         {
           "title": "Lufia - Curse of the Sinistrals (USA)_apfix",
@@ -85219,6 +85272,32 @@
             "rom": "https://archive.org/download/ultimate-rom-collection/Nintendo%20-%20DS.zip/Metroid%20Prime%20-%20Hunters%20%28USA%29%20%28Rev%201%29.zip"
           },
           "added": 1788811745739
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Monster%20Racers.zip"
+          },
+          "type": "nds",
+          "title": "Monster Racers",
+          "description": "In Monster Racers, players embark on a quest that will take them around the globe in search of monster breeds to train, nurture and race. Throughout their journeys, players build lasting friendships with new allies, and encounter daunting challenges from a bevy of rival trainers. The real fun comes from capturing wild monsters in their native habitats. As the player progresses, he or she can explore different regions, venture into secret habitats and discover more adventures. The game's race courses are filled with challenging obstacles that test both the players' and monsters' skills in controlling speed, jumping ability, and reaction time. With enough courage, skill and practice, players can make it to the greatest race in the world, the \"Super Cup.\" Using the Nintendo Wi-Fi connection, players can join up to three other trainers to compete in race tournaments or to capture new monsters on safari. [Koei]",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Monster%20Racers.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Monster%20Racers.png",
+          "backgroundPixelated": true,
+          "longTitle": "Monster Racers",
+          "added": 1796163517012
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Monster%20Rancher%20DS.zip"
+          },
+          "type": "nds",
+          "title": "Monster Rancher DS",
+          "description": "Raise, Train and Battle your monsters in Monster Rancher DS, the newest addition to the beloved breeding series. Filled with nostalgia from past games, fans of the series will recognize popular characters and monsters such as Mocchi and Suezo, in addition to new monsters to discover. Generate monsters by drawing pictures in the \"magic Field,\" or by speaking into the microphone in \"Incantation\" mode. Use your best strategy to raise, train, and battle your monsters. Can you become a legendary master breeder?",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Monster%20Rancher%20DS.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Monster%20Rancher%20DS.png",
+          "backgroundPixelated": true,
+          "longTitle": "Monster Rancher DS",
+          "added": 1796163534151
         },
         {
           "title": "Naruto Shippuden: Naruto vs Sasuke",
@@ -85832,6 +85911,45 @@
           "added": 1788811745737
         },
         {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Simpsons%20Game%2C%20The.zip"
+          },
+          "type": "nds",
+          "title": "The Simpsons Game",
+          "description": "When Bart finds a mysterious game manual, he realizes that he and his family have become the main characters of the newest hit video game -- The Simpsons Game!\r\n\r\nEach of the Simpsons are playable in this sidescroller action game and feature their own wacky, special abilities. Homer can transform into a large blob and roll his way through levels. Bart can don a cowl and cape and become Bartman, using his slingshot and gliding ability to overcome the game's goons. Lisa can use an all-touchscreen Hand of Buddha to solve puzzles and remove obstacles from her path, and Marge can control mobs to overwhelm anyone who stands in her way.\r\n\r\nEach of the game's twelve episodes parodies some bit of precious popular culture, including spoofs of such classic videogames as Frogger, Space Invaders, Pokémon, and Madden. The game is chock full of video and voice overs featuring the original cast and written by the show writers. The voices, story, and cutscenes means the game's irreverent humor include plenty of references for Simpsons fanatics who will catch all the inside jokes from old episodes.\r\n\r\nExclusive to the DS game is \"Pet Homer,\" a sort of virtual pet game where the player collects various items to feed to Homer (and watch the crazy outcome), as well as several multiplayer minigames.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/The%20Simpsons%20Game.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/The%20Simpsons%20Game.png",
+          "backgroundPixelated": true,
+          "longTitle": "The Simpsons Game",
+          "added": 1796163813024
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Theme%20Park.zip"
+          },
+          "type": "nds",
+          "title": "Theme Park",
+          "description": "Dominating the exciting world of Theme Park ownership is your goal in this strategy game from Bullfrog. The first task is to set up your rides within the available land, structuring convenient paths and queues and ideally leaving some space for bigger rides once they become available, and include some lakes and trees to increase the park's allure. Rides range from Teacups and Haunted Houses to the biggest most elaborate roller-coaster you can design, and water rides that loop around other rides.\r\n\r\nShops must also be included, so that the visitors can buy food, drinks and souvenirs - the cunning player will combine salt, sugar and caffeine settings to maximize consumer interest. Staff must be hired to keep everything running smoothly, and they will only work for what they consider a fair rate of pay.\r\n\r\nYou are competing against other Theme Parks, so don't let them get an advantage over you - monitor your success in attracting customers and financial viability closely using the supplied statistics pages. More important, ensure that research is adequately funded to produce new rides.\r\n\r\nIt can be played in three modes - Sandbox level lets you concentrate on the park design elements, while Sim and Full add more strategic features.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Theme%20Park.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Theme%20Park.png",
+          "backgroundPixelated": true,
+          "longTitle": "Theme Park",
+          "added": 1796163846412
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Tom%20Clancy%27s%20Splinter%20Cell%20-%20Chaos%20Theory.zip"
+          },
+          "type": "nds",
+          "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+          "description": "As Sam Fisher, Third Echelon's most skilled Splinter Cell operative, you are assigned to execute a hazardous series of operations to investigate and eliminate a new source of information attacks originating in North Korea. At your disposal is a lethal array of tactics ranging from Combat Knife techniques to experimental prototype weapons skills and more-radical hand-to-hand techniques such as the Inverted Chokehold. Experience the intensity of acting as a lone operative fighting tomorrow's threats in the field and of cooperating online with a partner to accomplish crucial missions.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Tom%20Clancy's%20Splinter%20Cell_%20Chaos%20Theory.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Tom%20Clancy's%20Splinter%20Cell_%20Chaos%20Theory.png",
+          "backgroundPixelated": true,
+          "longTitle": "Tom Clancy's Splinter Cell: Chaos Theory",
+          "added": 1796163767146
+        },
+        {
           "title": "Tony Hawk's American Sk8land",
           "longTitle": "Tony Hawk's American Sk8land",
           "type": "nds",
@@ -85921,6 +86039,32 @@
             "rom": "https://archive.org/download/nds-collection/Yu-Gi-Oh%21%205D%27s%20World%20Championship%202011%20-%20Over%20the%20Nexus.zip"
           },
           "added": 1788986295388
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Yu-Gi-Oh%21%20GX%20-%20Spirit%20Caller.zip"
+          },
+          "type": "nds",
+          "title": "Yu-Gi-Oh! GX Spirit Caller",
+          "description": "It is a brand new year at the Duel Academy and the students are excited to start school. You are placed in the Slifer Red Dorm, and soon after the start of the school year, strange things begin happening. As soon as these odd occurrences begin, you start hearing the voice of spirit duelist. This spirit is a good spirit and will help you duel and solve the mysteries surrounding the Duel Academy. Head to head worldwide dueling via the Nintendo Wi-Fi Connection. Includes over 1,500 cards. Create and edit the look of your character. Each game includes three exclusive trading cards.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Yu-Gi-Oh!%20GX%20Spirit%20Caller.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Yu-Gi-Oh!%20GX%20Spirit%20Caller.png",
+          "backgroundPixelated": true,
+          "longTitle": "Yu-Gi-Oh! GX Spirit Caller",
+          "added": 1796163649145
+        },
+        {
+          "props": {
+            "rom": "https://archive.org/download/nds-collection/Yu-Gi-Oh%21%20World%20Championship%202008.zip"
+          },
+          "type": "nds",
+          "title": "Yu-Gi-Oh! World Championship 2008",
+          "description": "Yu-Gi-Oh! World Championship 2008 is one of the World Championship game series, that released for 2008.\r\n\r\nTournament dueling is back with the official software of Yu-Gi-Oh! World Tournament 2008! Battle it out on two exciting game modes: \"World Championship\" mode, and the new \"Duel World\" mode, where you can venture through events, meet duel spirits, and buy new cards.",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Titles/resized/Yu-Gi-Oh!%20World%20Championship%202008.png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-nds-images/master/Named_Snaps/output/Yu-Gi-Oh!%20World%20Championship%202008.png",
+          "backgroundPixelated": true,
+          "longTitle": "Yu-Gi-Oh! World Championship 2008",
+          "added": 1796163681644
         }
       ]
     },
@@ -100358,21 +100502,6 @@
         },
         {
           "props": {
-            "uid": "21bdd9bc-187d-4d03-8512-2c0668e40cde",
-            "discs": [
-              "https://archive.org/download/chd_3do/CHD-3DO/Killing%20Time%20%28Europe%29.chd"
-            ]
-          },
-          "type": "beetle-psx",
-          "title": "Killing Time",
-          "description": "",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-3do-images/master/Named_Titles/resized/Killing%20Time%20(Europe).png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-3do-images/master/Named_Snaps/output/Killing%20Time%20(Europe).png",
-          "longTitle": "Killing Time",
-          "added": 1778461410930
-        },
-        {
-          "props": {
             "uid": "610f9dda-db29-4873-b4f6-a047875ef088",
             "discs": [
               "https://archive.org/download/chd_3do/CHD-3DO/Kingdom%20-%20The%20Far%20Reaches%20%28USA%2C%20Europe%29.chd"
@@ -112446,535 +112575,6 @@
       "longTitle": "🌟 NEO GEO CD 🌟 ",
       "thumbnail": "https://archive.org/download/image_20260510_1940/background%202025.png",
       "background": "https://archive.org/download/image_20260510_1940/Fundo%20neo%20geo%20cd.jpg"
-    },
-    {
-      "title": "Atari Jaguar CD",
-      "longTitle": "Atari Jaguar CD",
-      "description": "Jaguar CD foi um periférico que permitia ao console de videogame de video Atari Jaguar utilizar CD-ROM como mídia de armazenamento de jogos, lançado em 1995.\n\nSeu lançamento foi muito adiado, mas a Atari compriu sua promessa de desenvolver uma unidade de CD-ROM para o Jaguar. A unidade foi lançada na metade de 1995 por $149,95.[3] O dispositivo é conectado no Slot de Cartucho, na parte superior do Jaguar, e tinha um tunel de encaixe, evitando desconectar acidentalmente o aparelho, além disso, o desenho do Jaguar CD era realmente inovador e futurístico. O Jaguar CD também tinha um Slot para conectar os cartuchos do Jaguar, sem remover a unidade de CD-ROM. Ele possuía uma Memory Track (unidade de memória) separada para salvar o andamento dos jogos e os escores.",
-      "items": [
-        {
-          "props": {
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Baldies%20%28USA%29%20%28Rev%201%29.chd"
-            ],
-            "uid": "b5859347-3182-4a40-afc8-e9a69c8420d2",
-            "useRealBios": true,
-            "descriptions": {
-              "0": "Music On/Off",
-              "1": "Worker",
-              "2": "Angel Wings",
-              "3": "Flag",
-              "4": "Builder",
-              "5": "Shovel",
-              "6": "Hand",
-              "7": "Soldier",
-              "8": "Zoom In/Out",
-              "9": "Go To Location (Mark Location with fire)",
-              "*": "Scientist"
-            },
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            }
-          },
-          "type": "jaguarcd",
-          "title": "Baldies",
-          "description": "Ever want to rule the world? With Baldies you have the resources, but do you have the strategy and skill? Build your own society complete with workers, builders, soldiers, and scientists, and use them to conquer enemy territory. When it comes to killing your foe, creativity is highly encouraged. You can skunk 'em, drown 'em, blow 'em up, and electrocute 'em. Plan your attack well. The enemy is trying to do the same to you!",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Baldies.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Baldies.png",
-          "backgroundPixelated": true,
-          "longTitle": "Baldies",
-          "added": 1796158065031
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "be0b4317-0dac-4271-8364-620c1c5855cf",
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Battle%20Morph%20%28USA%29.chd"
-            ],
-            "descriptions": {
-              "0": "Music",
-              "1": "Weapon Bay A",
-              "2": "Twin Shot",
-              "3": "Weapon Bay B",
-              "4": "Weapon Bay C",
-              "5": "Top View (Close)",
-              "6": "Weapon Bay D",
-              "7": "Cross Hair",
-              "8": "Top View (Far)",
-              "9": "Toggle Views",
-              "*": "Reset (with #)",
-              "#": "Reset (with *)"
-            }
-          },
-          "type": "jaguarcd",
-          "title": "Battlemorph",
-          "description": "Battlemorph is the Jaguar CD sequel to the first Jaguar cartridge, Cybermorph. This game takes place 30 years after the original. The Pernitian empire, long thought to be extinct, is back with a vengeance. Your new War Griffon craft must travel to 8 different star clusters so that your star ship can find the plasma it needs to make it's way to the Pernish cluster. Once you take out the Pernish home world, the galaxy may be safe from the Pernitians once and for all.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Battlemorph.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Battlemorph.png",
-          "backgroundPixelated": true,
-          "longTitle": "Battlemorph",
-          "added": 1796158372879
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "2c270843-9133-41f9-8eaf-51391b9b7d35",
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Blue%20Lightning%20%28USA%29%20%28En%2CFr%2CDe%29%20%28Alt%29.chd"
-            ],
-            "useRealBios": true,
-            "descriptions": {
-              "0": "Music On/Off",
-              "1": "Afterburner",
-              "2": "Cruise",
-              "3": "Air Brake",
-              "*": "Reset",
-              "#": "Reset"
-            }
-          },
-          "type": "jaguarcd",
-          "title": "Blue Lightning",
-          "description": "A top U.N. General named Drako has gone renegade. As a member of the U.N's Blue Lightning squad, you must stop him from organizing a global crime empire and holding the world for ransom. Use a multi-national selection of deadly fighter and attack aircraft to stop Drako's military forces. Only you stand between Drako and world domination!",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Blue%20Lightning.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Blue%20Lightning.png",
-          "backgroundPixelated": true,
-          "longTitle": "Blue Lightning",
-          "added": 1796158417625
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "6e42979f-d3aa-4c7e-9bca-fbc8b7e24ea0",
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/BrainDead%2013%20%28USA%29.chd"
-            ],
-            "descriptions": {}
-          },
-          "type": "jaguarcd",
-          "title": "Brain Dead 13",
-          "description": "In Brain Dead 13, the player takes on the role of a young computer expert who one day is called to fix a computer at some scary castle and in no time flat, finds himself in trouble. It is up to the player to use the complex moves of an interactive movie to escape from the castle. This animated adventure is basically based on the player's judgment on which direction you think the character might go, and if the player guesses wrong, death.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Brain%20Dead%2013.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Brain%20Dead%2013.png",
-          "backgroundPixelated": true,
-          "longTitle": "Brain Dead 13",
-          "added": 1796158448803
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "0990379b-f317-4377-bdde-0e38a815576e",
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Dragon%27s%20Lair%20%28USA%29.chd"
-            ],
-            "descriptions": {}
-          },
-          "type": "jaguarcd",
-          "title": "Dragon's Lair",
-          "description": "Dragon's Lair features the hero, Dirk the Daring, attempting to rescue Princess Daphne from the evil dragon Singe, who has locked Princess Daphne in the foul wizard Mordroc's castle. The screen shows animated cutscenes, and the player executes an action by selecting a direction or pressing the sword button with correct timing, requiring the player to memorize each scenario in order to clear each quick time event. The comedy aspects of the game stemmed not only from the bizarre looking creatures and humorous death scenes, but also the fact that while Dirk was a skilled knight, he was somewhat clumsy in his efforts, as well as being a reluctant hero, prone to shrieking and reacting in horror to the various dangers he encounters.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Dragon's%20Lair.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Dragon's%20Lair.png",
-          "backgroundPixelated": true,
-          "longTitle": "Dragon's Lair",
-          "added": 1796158494099
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "54435965-c468-4f77-a068-a0796e141592",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Fast%20Food%2064%20%28USA%29%20%28Unl%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Fast Food 64",
-          "description": "The spiritual successor to the Atari 2600 game FAST FOOD by Telesys. In this game you take on the role of Mighty Mouth, a disembodied pair of hungry lips that are on a munching binge. You must watch out for the dreaded Purple Pickles because if you accidently eat too many Mighty Mouth will get indigestion and die! Game included five different modes, including a recreation of the original Atari 2600 game.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Fast%20Food%2064.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Fast%20Food%2064.png",
-          "backgroundPixelated": true,
-          "longTitle": "Fast Food 64",
-          "added": 1796158522015
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "75567366-c630-4313-aa43-816f09809145",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Frog%20Feast%20%28USA%29%20%28Unl%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Frog Feast",
-          "description": "Frog Feast is an after-market video game developed by Rastersoft for several game consoles. The latest system to receive the game was the Atari Jaguar and its CD attachment in 2007. While originally offered through Oldergames, due to difficulties with the company, Rastersoft has begun to sell Frog Feast directly. Gameplay Frog Feast is a tribute to the Mattel Intellivision game Frog Bog, and play is nearly identical. The game is played by either a single player against the CPU or a second player. Each version of Frog Feast is graphically identical, but limitations in storage media have led to alteration or removal of some aspects, including music and sound. Jaguar CD controversy The Atari Jaguar CD version handled by Oldergames in 2007 met many difficulties in the first run, as all fifty numbered copies were defective. The way in which they handled the problem left fans of the system considering a class-action lawsuit against Oldergames, which may have led to the operation closing down shop.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Frog%20Feast.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Frog%20Feast.png",
-          "backgroundPixelated": true,
-          "longTitle": "Frog Feast",
-          "added": 1796158552061
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "79055dca-401e-44e4-ab28-152b051432ac",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Highlander%20-%20The%20Last%20of%20the%20MacLeods%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Highlander: The Last of the MacLeods",
-          "description": "Quentin McCloud must rescue clan members during a journey across his world in this game for the Jaguar CD. Quentin is portrayed in 3D, as are his enemies, but most of his world is in 2D (much like Alone in the Dark and Resident Evil). Unfortunately, the 3D polygon construction of the characters is hideous, though the backgrounds and cut scenes are well done. The first-person control scheme has promise, but suffers from multiple problems. If Quentin is attacked from behind, by the time he pivots, he's usually dead. Highlander is a mediocre game deserving of consideration from Highlander fans but, even considering the scarcity of Jaguar CD titles, probably best left alone by others.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Highlander_%20The%20Last%20of%20the%20MacLeods.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Highlander_%20The%20Last%20of%20the%20MacLeods.png",
-          "backgroundPixelated": true,
-          "longTitle": "Highlander: The Last of the MacLeods",
-          "added": 1796158580289
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "6f4421df-fdaa-4c92-9e39-495f9e14ad14",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Hover%20Strike%20-%20Unconquered%20Lands%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Hover Strike: Unconquered Lands",
-          "description": "Hover Strike is a futuristic 3D action game where you pilot a lone hovercraft in a series of missions against overwhelming enemy forces. You must use your speed, firepower, and displays to outfight and outwit the enemy. The game presents a series of missions which must be completed before you can advance. Goals include destroying a certain number or type of enemy units. The missions take place in a variety of different planetary environments.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Hover%20Strike_%20Unconquered%20Lands.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Hover%20Strike_%20Unconquered%20Lands.png",
-          "backgroundPixelated": true,
-          "longTitle": "Hover Strike: Unconquered Lands",
-          "added": 1796158616809
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "0186b8ce-4c50-45ae-a528-5fd543a2f7b2",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Iron%20Soldier%202%20%28USA%29%20%28Songbird%20Limited%20Edition%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Iron Soldier 2",
-          "description": "Iron Soldier 2 is a first-person 3D giant mech game. Players must pilot their building-sized robots in a variety of missions ranging from search-and-destroy to surgical attacks to defending objectives. Starting with a limited set of weapons, players can collect more armaments throughout the game. Each weapon can be mounted on a certain part of the robot's body, but once mounted, no other weapons can be placed there. So, while there is a wide range of weapon configurations, not every weapon can be combined with others. Players can destroy buildings in levels to find crates containing new weapons and extra ammunition for current weapons.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Iron%20Soldier%202.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Iron%20Soldier%202.png",
-          "backgroundPixelated": true,
-          "longTitle": "Iron Soldier 2",
-          "added": 1796158659179
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "151fb624-7839-4322-9025-1548f6c08c4a",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Klax%20%28USA%29%20%28Unl%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Klax",
-          "description": "An action/puzzle game, the object is to catch assorted color falling tiles and create rows, columns, or diagonals of a single color. Each level requires a different pattern to be made, and the tiles fall faster, more at a time, and in an increasing number of colors as the game progresses. The Atari ST version of the game was ported by Cyrano Jones.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Klax.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Klax.png",
-          "backgroundPixelated": true,
-          "longTitle": "Klax",
-          "added": 1796158676805
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "355430f5-2f74-4480-90d0-fc04da899133",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Myst%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Myst",
-          "description": "You have just stumbled upon a most intriguing book, a book titled Myst. You have no idea where it came from, who wrote it, or how old it is. Reading through its pages provides you with only a description of an island world. But it's just a book, isn't it? As you reach the end of the book, you lay your hand on a page. Suddenly your own world dissolves into blackness, replaced with the island world the pages described. Now you're here, wherever here is, with no option but to explore. Myst is a first-person point-and-click adventure where the player controls a character known as The Stranger. Magically transported into the world described in the book, he needs to explore Myst Island and solve its mysteries. The game is presented as a series of static scenes where the player acts with the environment by clicking and manipulating objects. There are no enemies and it is not possible to die. Through Myst Island, the game is further divided into mini-worlds set in different ages accessed through different books.  The game's interface is reduced to a single cursor for navigation and interaction. Rather than collecting items and using them to solve puzzles, the player must gather subtly placed clues and manipulate complex mechanical devices in order to advance in the game. The world of Myst is mostly uninhabited, and the game has very few live-action scenes with characters and dialogue.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Myst.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Myst.png",
-          "backgroundPixelated": true,
-          "longTitle": "Myst",
-          "added": 1796158711695
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "920978f1-9c20-498f-8855-870ad75f4a14",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Primal%20Rage%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Primal Rage",
-          "description": "Primal Rage is a one-on-one fighting game featuring dinosaurs and giant apes as the fighters. The graphics are done with digitized stop-motion animation. Gameplay is similar to Mortal Kombat in that it is viewed from a side perspective, and features deadly finishing moves at the end of the match.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Primal%20Rage.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Primal%20Rage.png",
-          "backgroundPixelated": true,
-          "longTitle": "Primal Rage",
-          "added": 1796158739669
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "2bbdb286-eb9b-4025-8081-b6ea97d258b4",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Robinson%27s%20Requiem%20%28USA%29%20%28Unl%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Robinson's Requiem",
-          "description": "Robinson's Requiem is a 1994 survival simulation game developed by Silmarils and published by ReadySoft. The game has one sequel, Deus, released in 1996.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Robinson's%20Requiem.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Robinson's%20Requiem.png",
-          "backgroundPixelated": true,
-          "longTitle": "Robinson's Requiem",
-          "added": 1796158762581
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "49ee9a91-37ff-42b3-8800-432ccd78dead",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Saucer%20Wars%20%28USA%29%20%28Unl%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Saucer Wars",
-          "description": "In Saucer Wars you take on the role of scientist Milo Marslender. Your mission is to stop an alien invasion of Earth with your home made laser turret prototype. The aliens use special rifts in space to get to our planet faster. Your laser turret has accidently tuned into the alien forces signal. A timer on your laser turret will count down to zero. Once your timer hits zero, a new rift in psace time wipp open up, transporting you and your laser turret to another location! Keep taking out alien forces until you can reach the alien homeworld and destroy their Queen. It's up to you Dr. Marslender, now get out there and save humanity!",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Titles/resized/Saucer%20Wars.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Saucer%20Wars.png",
-          "backgroundPixelated": true,
-          "longTitle": "Saucer Wars",
-          "added": 1796158780605
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "f762969e-da91-4fe0-a99d-0350d91ba04d",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Space%20Ace%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Space Ace",
-          "description": "Space Ace is something like an interactive cartoon. You don't control each and every action of your character, but you control his reactions to the events taking place around him. As you watch each of the more than 40 animated sequences play out, you must decide in which direction Ace should go and when. You must choose at what points he should wield his laser staff and fire his laser gun, and when he should jump, duck, or run.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Space%20Ace.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Space%20Ace.png",
-          "backgroundPixelated": true,
-          "longTitle": "Space Ace",
-          "added": 1796158798949
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "e2775112-83af-4c12-950c-88eb3f82c3d1",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/Vid%20Grid%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "Vid Grid",
-          "description": "In Vid Grid, the video of a music video is chopped up into a grid (like a 3x3 square) and randomly rearranged. Some pieces may be flipped vertically or horizontally. As the music video plays it is up to the player to reassemble the pieces into a coherent image. Once the video has been reassembled the player can watch the rest of the music video in its unscrambled form. The music videos contained in Vid Grid are mainly popular MTV fare from the mid-1990s. Some of the bands represented include Aerosmith, Van Halen and Jimi Hendrix.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Vid%20Grid.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/Vid%20Grid.png",
-          "backgroundPixelated": true,
-          "longTitle": "Vid Grid",
-          "added": 1796158815795
-        },
-        {
-          "props": {
-            "mappings": {
-              "x": "firec",
-              "a": "fireb",
-              "b": "firea",
-              "y": "8",
-              "lb": "7",
-              "rb": "9",
-              "lt": "4",
-              "rt": "6"
-            },
-            "uid": "36800df1-66c5-48a9-8def-2f55b98d6f40",
-            "descriptions": {},
-            "discs": [
-              "https://archive.org/download/jagcd-chd-zstd/jagcd-chd-zstd/World%20Tour%20Racing%20%28USA%29.chd"
-            ]
-          },
-          "type": "jaguarcd",
-          "title": "World Tour Racing",
-          "description": "World Tour Racing was the first racer available for the Atari Jaguar CD. Earlier cartridge games, like Super Burnout and Checkered Flag were received with mixed reviews, which created some excitement for the release of WTR. Gameplay includes customizable cars, seven different racing views, and surprisingly intelligent AI. World Tour Racing also features a damage system -- too many mid-race collisions will force drivers to the pits.",
-          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/World%20Tour%20Racing.png",
-          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-jaguar-images/master/Named_Snaps/output/World%20Tour%20Racing.png",
-          "backgroundPixelated": true,
-          "longTitle": "World Tour Racing",
-          "added": 1796158834269
-        }
-      ],
-      "background": "https://www.dropbox.com/scl/fi/56yrmq8wcudrlupyhlshn/atary-jaguar-cd-fundo.jpg?rlkey=spzzcrfgjpa37pv3nelflkcak&dl=0",
-      "thumbnail": "https://archive.org/download/image_20260510_1940/atari%20jaguar%20cd%20frente.png"
     }
   ],
   "thumbnail": "https://archive.org/download/image_20260510_1940/tema%20do%20wecade2.png",
